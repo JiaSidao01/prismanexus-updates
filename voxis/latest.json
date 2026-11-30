@@ -1,19 +1,19 @@
 {
-  "version": "0.12.6",
-  "notes": "## What's New\n\n- **Updates come from a new address.** Voxis now looks for its updates in a new place. Nothing changes for you: install this version like any other, and the next ones will arrive by themselves as before.\n\n## Fixes\n\n- Polish and internal improvements.",
-  "pub_date": "2026-11-30T09:23:13.040Z",
+  "version": "0.12.7",
+  "notes": "## What's New\n\n- **Patch notes are easier to read.** Titles, bold text and lists now show as they should, instead of raw symbols.\n- **The command palette tells you more.** It shows whether text formatting is on or off and lets you switch it from there. An online service that has no key yet is marked \"Key missing\" and takes you to the page where you add one.\n- **A question when a shortcut is already taken.** If you give a shortcut a key combination that another one already uses, Voxis asks before saving. You can keep it for both or cancel.\n- **A new glass slider, \"Button backing\".** In Settings, Appearance, Glass. It puts a soft backing under the buttons of the glass bars, so their text stays readable over a busy background. It starts at 0, which means off.\n- **New starting values for the glass.** They apply to a new install, or when you press \"Restore\".\n- The \"Motion\" tab of the Appearance page is now called \"Performance\".\n\n## Fixes\n\n- Dictation could stay blocked until Voxis was restarted, after a local transcription froze or after pressing the shortcut again very quickly. It now recovers on its own. A long local transcription is never cut short.\n- On a new install, the two dictation shortcuts work right away: Left Ctrl + Left Shift + V for push-to-talk, Left Ctrl + Left Shift + B to start and stop.\n- The \"Dictate\" button and a click on the widget no longer start a dictation during a meeting recording, or while the previous dictation is still being finished.\n- An online service picked for formatting from the command palette is now used as expected.\n- Deleting a mode you were using switches formatting back to raw text, instead of keeping a mode that no longer exists.\n- Polish and internal improvements.",
+  "pub_date": "2026-11-30T20:14:25.661Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzdTeUtjdXJZWmZ0N1JjaDM1UkovQ25JdDJ6bzNtajdIUmNURHN0K2MwQlB4TGoyYU14UmhKZFFhRHQ4QlVSbzlhTEpOd2dxZUtrVTF6MUE5ZDZxbUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwNDQxCWZpbGU6Vm94aXNfMC4xMi42X3g2NC1zZXR1cC5leGUKMFFvVEZNeWtnOHJ5WEdtcndCaW1UMjdkQnl4YkFHQ3U4WC8yR053aWgyd0VGbzdWVUhKSzV0L2FwbDFlNnNOemY2ajNYUVpFMCtOMVFIZjEvb0JqRFE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.6/Voxis_0.12.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzJVaGxMcGkwSjJXNVlPTGJCS0VHRlBScGtVWGdPWE9VbXl2anl4ampIaGcwL0MrQk1ZQnc2ci9ST3gwTUJWSFEwMHN2Y0dzN0xDVUw5Qyt4SE45VWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NjM5CWZpbGU6Vm94aXNfMC4xMi43X3g2NC1zZXR1cC5leGUKajhSbVRGTDE0cFpYa1hOYy9tSUV5QTdIRmMrV3dLMTJDODh4SWdLTkVFV0N3Vkh1SVlNSVF0bnBNSnRaTlJlZ092K2tqNDZhblJIMnY2N2pSM3RnQmc9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.7/Voxis_0.12.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzdTeUtjdXJZWmZ0N1JjaDM1UkovQ25JdDJ6bzNtajdIUmNURHN0K2MwQlB4TGoyYU14UmhKZFFhRHQ4QlVSbzlhTEpOd2dxZUtrVTF6MUE5ZDZxbUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwNDQxCWZpbGU6Vm94aXNfMC4xMi42X3g2NC1zZXR1cC5leGUKMFFvVEZNeWtnOHJ5WEdtcndCaW1UMjdkQnl4YkFHQ3U4WC8yR053aWgyd0VGbzdWVUhKSzV0L2FwbDFlNnNOemY2ajNYUVpFMCtOMVFIZjEvb0JqRFE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.6/Voxis_0.12.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzJVaGxMcGkwSjJXNVlPTGJCS0VHRlBScGtVWGdPWE9VbXl2anl4ampIaGcwL0MrQk1ZQnc2ci9ST3gwTUJWSFEwMHN2Y0dzN0xDVUw5Qyt4SE45VWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NjM5CWZpbGU6Vm94aXNfMC4xMi43X3g2NC1zZXR1cC5leGUKajhSbVRGTDE0cFpYa1hOYy9tSUV5QTdIRmMrV3dLMTJDODh4SWdLTkVFV0N3Vkh1SVlNSVF0bnBNSnRaTlJlZ092K2tqNDZhblJIMnY2N2pSM3RnQmc9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.7/Voxis_0.12.7_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzFxaW5yWHV2eWttOFF2b0Y2aXJDOUtrc3ZPSEI2NG5OdkNHeTM0bnpRVHV2ZFJQYkYrSElGVUNrcWtoVmtZSnNWMU5qem9rajNZWk9aVSt1RHZMYXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwNDQxCWZpbGU6Vm94aXNfMC4xMi42X3g2NF9lbi1VUy5tc2kKQ1VsU3Uwa2RNOXRmUUdpV2svSmRtOWxLSDA4cXZtMy9WYVJ5ZWhUL3lEZG1MNkV3QTJYeERvVi8xVlZlZUVTVGZjYnBha3U4N29xSnY0MStzTDc4QVE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.6/Voxis_0.12.6_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sb3c1M1REd2FmeHdTVUpMemsrYVM1ZjJ0YVdLbkhXUDByU0J4VGZHeXdPaGM1TGR2R1c0TFY1WnFhYWlDWGYxUHcrNGs3dytGUUJhdnE4SUlrMTlTdXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NjM5CWZpbGU6Vm94aXNfMC4xMi43X3g2NF9lbi1VUy5tc2kKU1NmNFRaZWdvMTdmcUVnN2ZmS2E4QXF0WWpSNGY2dkE3cEptSys5QmlRSHd6dDRUTVJSUjZSallWQ0ZNVHV6emVvcE4xdjZ2d0JXM1NCMDVzNm9qREE9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.7/Voxis_0.12.7_x64_en-US.msi"
     }
   }
 }
