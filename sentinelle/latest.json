@@ -1,27 +1,27 @@
 {
-  "version": "0.1.5",
-  "notes": "- Parking spaces, storage rooms and boxes no longer slip in among your offers.\n- Régie VPI listings show their title, price and location again.\n- Scans now warns you when a website's listings start arriving without a price or a location, so a change on that website no longer goes unnoticed.\n- Today now opens on rentals, and its switch reads Rental, Purchase, Both.\n- On smaller screens, the window now opens fully inside the screen.\n- The legal text at the bottom of PDF reports no longer runs off the page.\n\nSecurity updates, polish and internal improvements.",
-  "pub_date": "2026-11-19T07:30:00Z",
+  "version": "0.1.6",
+  "notes": "- When this computer loses its internet connection, a message now appears at the bottom of the window within a couple of seconds, and it goes away as soon as the connection is back.\n- If your internet box is on but the internet itself is down, the app now tells you that none of the websites answered during the last scan, with the time.\n- Scheduled scans now wait while you are offline and start again on their own once you are back, instead of failing.\n\nPolish and internal improvements.",
+  "pub_date": "2026-12-03T19:15:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcXhERm1JakRuMVorb3hjaWcza2lxa015RGhyQlJuY3hhTUlia1RDRjE3eWxoMWlVVTFLQ05yYVZWLzRRNlh2NkE1dUpwTWoxNjNHU2pHS2hyYTNvV2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM4MjQ3CWZpbGU6U2VudGluZWxsZV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKTmhxR3FQMk9wOVE2ZXQ5b00rd004VWszbEhnRjFPeTMxSVdiYytzYnJkMmxvWTNScHFrNUpnbmxENVdwZVZDWWNwMWZYMmFtREdRcEM2ZlVQV2JGRFE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.5/Sentinelle-v0.1.5-windows-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTg2SGh2V0JCTjB5bFpISTc1Qjh5VjhCR0xhNVo4RVNCNG1jM2lPSWFKMzRGR3drSWQ0Z0FHdGZWNGEyTFR0V2FXRkt1Tk5CRHZITngrVWtISzdaOGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkyNzk5CWZpbGU6U2VudGluZWxsZV8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKeEJiTkNRdk1BNzlsM1NWVjNTUGFZUGZLK1ZxczNNLzNtT2F2STRsa2M0NG9abVh1T0dqOUl4VUhHWHowWURacTVPQkR2b2sxNjJhSWVIMDl3YzNEQ1E9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.6/Sentinelle-v0.1.6-windows-x86_64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcXhERm1JakRuMVorb3hjaWcza2lxa015RGhyQlJuY3hhTUlia1RDRjE3eWxoMWlVVTFLQ05yYVZWLzRRNlh2NkE1dUpwTWoxNjNHU2pHS2hyYTNvV2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM4MjQ3CWZpbGU6U2VudGluZWxsZV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKTmhxR3FQMk9wOVE2ZXQ5b00rd004VWszbEhnRjFPeTMxSVdiYytzYnJkMmxvWTNScHFrNUpnbmxENVdwZVZDWWNwMWZYMmFtREdRcEM2ZlVQV2JGRFE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.5/Sentinelle-v0.1.5-windows-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTg2SGh2V0JCTjB5bFpISTc1Qjh5VjhCR0xhNVo4RVNCNG1jM2lPSWFKMzRGR3drSWQ0Z0FHdGZWNGEyTFR0V2FXRkt1Tk5CRHZITngrVWtISzdaOGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkyNzk5CWZpbGU6U2VudGluZWxsZV8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKeEJiTkNRdk1BNzlsM1NWVjNTUGFZUGZLK1ZxczNNLzNtT2F2STRsa2M0NG9abVh1T0dqOUl4VUhHWHowWURacTVPQkR2b2sxNjJhSWVIMDl3YzNEQ1E9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.6/Sentinelle-v0.1.6-windows-x86_64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTMxc1ZNbWF4VkVxSTAxUmlGbmdQYzBna3ozMDRMSEZObVJiakVZenF4SW00QVg1cnREZUdGOWxWOFE3dmo3R0U4WnJYVDZwQi93TzhvcFlxSUo4UVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM4MjQ3CWZpbGU6U2VudGluZWxsZV8wLjEuNV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjUKVVZYVkoxbDQ3TXhNRkdBSUZnSXp6bExQSWtGQzlCQXVNZlM5RU9Cb0FhNzRnTXgxZEdyb2lMaEZzY20wZ3diOVVmRjBLYy83Z1JKeXc2NnIyZjdqREE9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.5/Sentinelle-v0.1.5-windows-x86_64.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcXk1aTA5Nm5jdXF4WHNCckNLZXV2L3FEZndCeGJsczhzYUVEOFV2T0lFdkNmRzcyMyt0bEpkdjBVQStFcDFqV3JmQzQrSkw1QmFBQ2orTUZndkpYY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkyNzk5CWZpbGU6U2VudGluZWxsZV8wLjEuNl94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjYKMENOT2xYQVZBTTIzT1RHcUd0YWlwNUZsRmYxeHdObk5DdmhoaVI0dy8zLy9UTWZObE0wTTJGQWlJbE55aDBWWEdaN3BSQW15OTF3UUJuLzFxcm9yREE9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.6/Sentinelle-v0.1.6-windows-x86_64.msi"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTFqZWlFMGdQamQ5VENjRUptb2U3bVpBZk9LMjYrM1lQTXd2OHdDcjlRKytHY0FKSXdhMElSTUt0TTZpeEtRdVhHM1lBbW5mZDIrZlVQRmFlLzBGb3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM3NTc3CWZpbGU6U2VudGluZWxsZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKSFIzLzdPRmNUM1BrUHp1bW5LSUNGZFdKc2JLQlMzODI4MjgrYXZIdkUxNk1LR1k1WUtWV2lGMzFuU21tZXZMZmp3bjdmMjI1Sy9FVW8za0FEYUZFRGc9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.5/Sentinelle-v0.1.5-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTYyVmo3a1JWV055Ni9YNU1qQ0dxVnBZK3VRbUI2M3g4U1dkREpyZmZNVE9kRzc4clVNOXZpNnNvRmU4UnNNdXlxZ0JoU0FFR3JHWDZUK2ZENGRiMFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkyMzg1CWZpbGU6U2VudGluZWxsZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKWWwwaUV1MitPUy95YjdWVzNLUk1lVDNITmFGLzI2NVNFV2hHblJRYnlRQTdaV2xLR2NENUJibmMvU3lsUTF6SjJVRkFFVk1yOXF4THpsZC96YlJEQUE9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.6/Sentinelle-v0.1.6-macos-universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTFqZWlFMGdQamQ5VENjRUptb2U3bVpBZk9LMjYrM1lQTXd2OHdDcjlRKytHY0FKSXdhMElSTUt0TTZpeEtRdVhHM1lBbW5mZDIrZlVQRmFlLzBGb3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDM3NTc3CWZpbGU6U2VudGluZWxsZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUKSFIzLzdPRmNUM1BrUHp1bW5LSUNGZFdKc2JLQlMzODI4MjgrYXZIdkUxNk1LR1k1WUtWV2lGMzFuU21tZXZMZmp3bjdmMjI1Sy9FVW8za0FEYUZFRGc9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.5/Sentinelle-v0.1.5-macos-universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYmZNTEtNMGxjcTYyVmo3a1JWV055Ni9YNU1qQ0dxVnBZK3VRbUI2M3g4U1dkREpyZmZNVE9kRzc4clVNOXZpNnNvRmU4UnNNdXlxZ0JoU0FFR3JHWDZUK2ZENGRiMFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkyMzg1CWZpbGU6U2VudGluZWxsZS5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYKWWwwaUV1MitPUy95YjdWVzNLUk1lVDNITmFGLzI2NVNFV2hHblJRYnlRQTdaV2xLR2NENUJibmMvU3lsUTF6SjJVRkFFVk1yOXF4THpsZC96YlJEQUE9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/sentinelle-v0.1.6/Sentinelle-v0.1.6-macos-universal.app.tar.gz"
     }
   }
 }
