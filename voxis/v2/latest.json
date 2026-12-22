@@ -1,0 +1,19 @@
+{
+  "version": "0.12.13",
+  "notes": "## What's New\n\n- **A new key to check your updates.** Before it installs an update, Voxis checks that it really comes from us. That check now uses a new key, which we changed as a precaution. Nothing changes for you: install this version like any other, and the next ones will arrive by themselves as before.",
+  "pub_date": "2026-12-22T15:46:27.340Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzlBNElEV1h6bnpGdXlUb0hBUWZUU2pnTkpWWWFTRlZ4QVZQeStaQTRTUFR1ak8xeEdSSWlIeVZwQ1RsdE9Ld3BNcmZlQ1ViSlpoUlJIVUQ1RzdsM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0Mjc0CWZpbGU6Vm94aXNfMC4xMi4xM194NjQtc2V0dXAuZXhlCnJadCtmdHUyL01RQTRPcUlwcno3V0x0VFhONWZwUlJ2RTMrWDljZnMyZTh5aHVNV2x3YXVjcDNDcGJ0WjU4OUt1OUVlWnNpWDkzNjdoUjVlZVZPVUJnPT0K",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.13/Voxis_0.12.13_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzlBNElEV1h6bnpGdXlUb0hBUWZUU2pnTkpWWWFTRlZ4QVZQeStaQTRTUFR1ak8xeEdSSWlIeVZwQ1RsdE9Ld3BNcmZlQ1ViSlpoUlJIVUQ1RzdsM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0Mjc0CWZpbGU6Vm94aXNfMC4xMi4xM194NjQtc2V0dXAuZXhlCnJadCtmdHUyL01RQTRPcUlwcno3V0x0VFhONWZwUlJ2RTMrWDljZnMyZTh5aHVNV2x3YXVjcDNDcGJ0WjU4OUt1OUVlWnNpWDkzNjdoUjVlZVZPVUJnPT0K",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.13/Voxis_0.12.13_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTGxCWlRWYk1sbzJDcnFkOEwybTdaRlBpcDA1YVB4dVpBc014anlFeUw2aXd6N1hOZnVIUFVPUmNmcm5uc3V5MUZhM29EUTd5bEVuRURwODBvQnFHRjcyOW1iNWFzM3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0Mjc0CWZpbGU6Vm94aXNfMC4xMi4xM194NjRfZW4tVVMubXNpClMvS3ZRWE1QS25OTG1PZTFPRSswWnRHR29HZVNJNk40SjQzM1E1RXBoNXlRakV1dmxtRWVPbXJ6RE5Memx4OWxtVXZ4UEs4SkRjK0hqR3dJL3kwbkR3PT0K",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/voxis-v0.12.13/Voxis_0.12.13_x64_en-US.msi"
+    }
+  }
+}
