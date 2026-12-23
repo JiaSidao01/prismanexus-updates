@@ -1,12 +1,12 @@
 {
-  "version": "0.15.1",
-  "notes": "## Fixes\n- An order line or an alert line dropped outside the prices (on the RSI, on the dates, above or below the chart) goes back to its place and nothing is sent. Before, it took a price far from the market, and with one-click trading the demo order left at once.\n- The price you see on a line while you move it is the price Assay keeps, even if the chart rescales at that moment.\n- Right-clicking the dates no longer offers an alert or a line at a price that doesn't exist.",
-  "pub_date": "2026-12-23T06:40:34.000Z",
-  "size": 9754467,
+  "version": "0.16.1",
+  "notes": "## What's New\n- The chart is now the main screen. The Assay menu keeps three pages: Chart, Dashboard and Settings.\n- Settings is shorter: seven sections, one shown at a time.\n- The settings of the strategy moved to its own page. Open it from the Strategy tab, on the right of the chart, where the backtests are too.\n- Your BloFin fee tier, the slippage and the starting capital are now behind the gear of the bottom panel.\n- The \"+\" of the bottom panel adds a paper account. Right-click \"Paper trading\" to open, reset or delete the account you see.\n- A new alert can be on any token, without changing chart: click its name at the top of the window.\n- Buttons where you choose one thing look the same everywhere. What appears unfolds gently, unless Windows is set to show fewer animations.\n- A timeframe you star slides into its place, and the list stays still while you pick.\n- In the Import window, you can now drop a file instead of choosing it. The whole of Assay takes it while that window is open.\n\n## Good to know\n- Every setting keeps its value. Only the place where you change it is new.\n- Inviting someone is put aside for now: its page left the menu.\n- The Dashboard is empty for now. Your statistics will come there.\n\n## Fixes\n- Clicking a star in the list of timeframes could miss, because the list moved under the pointer.\n- Very large figures on the Strategy page no longer stick out of their box.\n- The lists you open to choose something follow your theme, instead of the grey of Windows.\n- In a small window, the tabs on the right no longer show a scroll bar. Turn the wheel over them to see the rest.",
+  "pub_date": "2026-12-23T10:02:43.000Z",
+  "size": 9771261,
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVNFa0Y5ZVYzcUNKaVZ5Tjh5dG41M2xMSFJUdzM2WE9jeTVlWXZLN0kzYVozUXFENExubW9NN0FYL2F5SjVjV2V5enRFMGxud0YvMnduNTU1bjBUMWpid0FvSHNad2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4MDM0CWZpbGU6QXNzYXlfMC4xNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjEKT1dXSzV5SGJldUJMajBxMFpnc3NLVWF5S0dZcHRUdTZsRlAvaWtGWlFoOFJPRkFSWGo1MFQ4dnJuaTlQMFZOM09KUmszQktINW1oZVc2WWJQd3Z1RHc9PQo=",
-      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/assay-v0.15.1/Assay_0.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVNFa0Y5ZVYzcUNJUllhL1lIZ2VzSFJvSURSbDJ2SkdnSXRLTlVnRmJjZFhuR1lzUGh6NklKSENXSC90ejNJTEFDNHhJeEY2eFdNRWMzUDR2ZFZFVlB3cCtCbE5NQVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwMTYzCWZpbGU6QXNzYXlfMC4xNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE2LjEKcm8zWGFCUG13R05UcHhLdXBvRWlqOGRpaVI2cDR4V2NOc01odkJEbjFaK1lzb1ZHeHN2TUhSNDdOb0gwWWM3b2prdThUWHZ0bXRUTkhJNzBuOHIwQkE9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/assay-v0.16.1/Assay_0.16.1_x64-setup.exe"
     }
   }
 }
