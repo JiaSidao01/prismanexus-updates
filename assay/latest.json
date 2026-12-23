@@ -1,0 +1,12 @@
+{
+  "version": "0.15.1",
+  "notes": "## Fixes\n- An order line or an alert line dropped outside the prices (on the RSI, on the dates, above or below the chart) goes back to its place and nothing is sent. Before, it took a price far from the market, and with one-click trading the demo order left at once.\n- The price you see on a line while you move it is the price Assay keeps, even if the chart rescales at that moment.\n- Right-clicking the dates no longer offers an alert or a line at a price that doesn't exist.",
+  "pub_date": "2026-12-23T06:40:34.000Z",
+  "size": 9754467,
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZVNFa0Y5ZVYzcUNKaVZ5Tjh5dG41M2xMSFJUdzM2WE9jeTVlWXZLN0kzYVozUXFENExubW9NN0FYL2F5SjVjV2V5enRFMGxud0YvMnduNTU1bjBUMWpid0FvSHNad2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4MDM0CWZpbGU6QXNzYXlfMC4xNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjEKT1dXSzV5SGJldUJMajBxMFpnc3NLVWF5S0dZcHRUdTZsRlAvaWtGWlFoOFJPRkFSWGo1MFQ4dnJuaTlQMFZOM09KUmszQktINW1oZVc2WWJQd3Z1RHc9PQo=",
+      "url": "https://github.com/JiaSidao01/prismanexus-updates/releases/download/assay-v0.15.1/Assay_0.15.1_x64-setup.exe"
+    }
+  }
+}
